@@ -1,0 +1,14 @@
+{
+  "font_name": "KiriKaku JP",
+  "version": "1.0.0",
+  "total_processed": 7791,
+  "from_ZenKakuGothicNew": 7549,
+  "from_RocknRollOne": 239,
+  "empty_whitespace": 3,
+  "ok_count": 7791,
+  "anomalies": [],
+  "ttf_bytes": 2497152,
+  "woff2_bytes": 1353232,
+  "anomaly_count": 0,
+  "elapsed_sec": 15.85
+}

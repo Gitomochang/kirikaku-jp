@@ -1,0 +1,526 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>KiriKaku JP（キリカク JP）— 幾何学ぶつ切り日本語ディスプレイフォント</title>
+  <meta name="description" content="スパッと切りっぱなしのぶつ切り端と軽やかなリズム感を持つ、SIL OFL 1.1 の無料日本語ディスプレイフォント KiriKaku JP（JIS 第1・第2水準 6,682漢字収録）。" />
+  <meta property="og:title" content="KiriKaku JP（キリカク JP）— 無料日本語ディスプレイフォント" />
+  <meta property="og:description" content="JIS 第1・第2水準（6,682漢字）収録・SIL OFL 1.1。ポスター・SNS見出し・イベントバナー向けの幾何学カット日本語フォント。" />
+  <meta property="og:image" content="./specimen/kirikaku_jp_specimen.png" />
+  <style>
+    @font-face {
+      font-family: "KiriKaku JP";
+      src: url("./fonts/KiriKakuJP-Regular.woff2") format("woff2"),
+           url("./fonts/KiriKakuJP-Regular.ttf") format("truetype");
+      font-weight: 400;
+      font-style: normal;
+      font-display: swap;
+    }
+
+    :root {
+      --bg: #f7f4f2;
+      --surface: #ffffff;
+      --ink: #14171e;
+      --muted: #5a6070;
+      --border: #e2ddd9;
+      --red: #d6303c;
+      --violet: #5d2f88;
+      --violet-dark: #351952;
+      --green: #87a428;
+      --amber: #f5b62a;
+      --radius: 18px;
+    }
+
+    * { box-sizing: border-box; }
+
+    body {
+      margin: 0;
+      background: var(--bg);
+      color: var(--ink);
+      font-family: -apple-system, BlinkMacSystemFont, "Hiragino Kaku Gothic ProN", "BIZ UDPGothic", "Noto Sans JP", sans-serif;
+      line-height: 1.65;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    .kk {
+      font-family: "KiriKaku JP", sans-serif;
+    }
+
+    /* Top Hero */
+    .hero {
+      background: var(--violet-dark);
+      color: #ffffff;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .hero-stripe {
+      display: grid;
+      grid-template-columns: 1fr 1fr 1fr;
+      height: 10px;
+    }
+    .hero-stripe span:nth-child(1) { background: var(--red); }
+    .hero-stripe span:nth-child(2) { background: var(--violet); }
+    .hero-stripe span:nth-child(3) { background: var(--green); }
+
+    .container {
+      max-width: 1120px;
+      margin: 0 auto;
+      padding: 0 24px;
+    }
+
+    .hero-inner {
+      padding: 64px 0 56px;
+    }
+
+    .badge-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-bottom: 20px;
+    }
+
+    .badge {
+      display: inline-flex;
+      align-items: center;
+      padding: 5px 13px;
+      border-radius: 999px;
+      font-size: 13px;
+      font-weight: 700;
+      background: rgba(255, 255, 255, 0.14);
+      color: #f4effa;
+      letter-spacing: 0.02em;
+    }
+
+    .hero-title {
+      font-size: clamp(48px, 8vw, 92px);
+      line-height: 1.08;
+      margin: 0 0 12px;
+      letter-spacing: -0.01em;
+    }
+
+    .hero-sub-jp {
+      font-size: clamp(24px, 3.6vw, 40px);
+      color: #ffe070;
+      margin: 0 0 22px;
+      line-height: 1.3;
+    }
+
+    .hero-desc {
+      max-width: 720px;
+      font-size: 16px;
+      color: #ded6ea;
+      margin: 0 0 32px;
+    }
+
+    .cta-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      align-items: center;
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 14px 24px;
+      border-radius: 12px;
+      font-weight: 700;
+      font-size: 15px;
+      text-decoration: none;
+      cursor: pointer;
+      border: none;
+      transition: transform 0.12s ease, opacity 0.12s ease;
+    }
+    .btn:hover { transform: translateY(-1px); opacity: 0.94; }
+
+    .btn-primary {
+      background: var(--red);
+      color: #ffffff;
+      box-shadow: 0 8px 22px rgba(214, 48, 60, 0.35);
+    }
+
+    .btn-secondary {
+      background: #ffffff;
+      color: var(--violet-dark);
+    }
+
+    .btn-ghost {
+      background: rgba(255, 255, 255, 0.12);
+      color: #ffffff;
+      border: 1px solid rgba(255, 255, 255, 0.25);
+    }
+
+    /* Main Sections */
+    main {
+      padding: 44px 0 84px;
+    }
+
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 28px 30px;
+      margin-bottom: 28px;
+      box-shadow: 0 4px 18px rgba(20, 23, 30, 0.04);
+    }
+
+    .section-title {
+      font-size: 20px;
+      font-weight: 800;
+      margin: 0 0 18px;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+    .section-title::before {
+      content: "";
+      display: inline-block;
+      width: 6px;
+      height: 22px;
+      border-radius: 3px;
+      background: var(--red);
+    }
+
+    /* Interactive Tester */
+    .controls {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 16px 22px;
+      align-items: center;
+      padding: 14px 18px;
+      background: #f5f3f1;
+      border-radius: 12px;
+      margin-bottom: 16px;
+    }
+
+    .control-group {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      font-size: 13px;
+      font-weight: 700;
+      color: var(--muted);
+    }
+
+    .control-group input[type="range"] {
+      accent-color: var(--red);
+      width: 110px;
+    }
+
+    .swatches {
+      display: flex;
+      gap: 8px;
+      margin-left: auto;
+    }
+
+    .swatch {
+      width: 28px;
+      height: 28px;
+      border-radius: 50%;
+      border: 2px solid rgba(0, 0, 0, 0.16);
+      cursor: pointer;
+      transition: transform 0.12s ease;
+    }
+    .swatch:hover { transform: scale(1.1); }
+    .swatch.active { outline: 3px solid var(--ink); outline-offset: 2px; }
+
+    .preset-pills {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-bottom: 14px;
+    }
+
+    .pill {
+      padding: 6px 12px;
+      border-radius: 999px;
+      border: 1px solid var(--border);
+      background: #ffffff;
+      font-size: 13px;
+      font-weight: 600;
+      color: var(--ink);
+      cursor: pointer;
+    }
+    .pill:hover {
+      border-color: var(--red);
+      color: var(--red);
+    }
+
+    .tester-stage {
+      border-radius: 16px;
+      padding: 36px 32px;
+      min-height: 220px;
+      border: 1px solid var(--border);
+      transition: background-color 0.2s ease, color 0.2s ease;
+    }
+
+    .tester-input {
+      width: 100%;
+      min-height: 150px;
+      border: none;
+      outline: none;
+      background: transparent;
+      color: inherit;
+      font-family: "KiriKaku JP", sans-serif;
+      font-size: 56px;
+      line-height: 1.3;
+      letter-spacing: -0.02em;
+      resize: vertical;
+    }
+
+    /* Feature Grid */
+    .grid-3 {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 18px;
+    }
+
+    .mini-box {
+      padding: 20px;
+      border-radius: 14px;
+      background: #faf8f6;
+      border: 1px solid var(--border);
+    }
+
+    .mini-box h3 {
+      margin: 0 0 8px;
+      font-size: 16px;
+    }
+
+    .mini-box p {
+      margin: 0;
+      font-size: 14px;
+      color: var(--muted);
+    }
+
+    /* Specimen Image */
+    .specimen-img {
+      width: 100%;
+      height: auto;
+      border-radius: 12px;
+      border: 1px solid var(--border);
+      display: block;
+    }
+
+    /* Code Block */
+    .code-wrap {
+      position: relative;
+    }
+
+    pre {
+      background: #1a1d26;
+      color: #edf1f8;
+      padding: 18px 20px;
+      border-radius: 12px;
+      overflow-x: auto;
+      font-size: 13.5px;
+      line-height: 1.6;
+      margin: 0;
+    }
+
+    .copy-btn {
+      position: absolute;
+      top: 12px;
+      right: 12px;
+      padding: 6px 12px;
+      border-radius: 8px;
+      border: 1px solid rgba(255, 255, 255, 0.2);
+      background: rgba(255, 255, 255, 0.1);
+      color: #ffffff;
+      font-size: 12px;
+      font-weight: 700;
+      cursor: pointer;
+    }
+    .copy-btn:hover { background: rgba(255, 255, 255, 0.2); }
+
+    footer {
+      border-top: 1px solid var(--border);
+      padding: 32px 0 48px;
+      font-size: 13.5px;
+      color: var(--muted);
+    }
+
+    footer a { color: var(--violet); }
+  </style>
+</head>
+<body>
+  <header class="hero">
+    <div class="container hero-inner">
+      <div class="badge-row">
+        <span class="badge">v1.0.0</span>
+        <span class="badge">SIL OFL 1.1（商用・個人利用無料）</span>
+        <span class="badge">JIS 第1・第2水準 6,682 漢字収録</span>
+        <span class="badge">総グリフ数 7,791</span>
+      </div>
+      <h1 class="hero-title kk">KiriKaku JP</h1>
+      <p class="hero-sub-jp kk">キリカク JP — 切りっぱなしエッジの日本語見出し書体</p>
+      <p class="hero-desc">
+        スパッとぶつ切りの幾何学エッジと、軽快なリズム感を持つ日本語ディスプレイフォントです。
+        ポスター、SNS バナー、イベント広報、サムネイル見出しまで、1 フォント単体でも欧文ディスプレイ書体との混植でも映えるように設計しました。
+      </p>
+      <div class="cta-row">
+        <a class="btn btn-primary" href="./KiriKakuJP-v1.0.0.zip" download>
+          ZIP 一式をダウンロード（3.4 MB）
+        </a>
+        <a class="btn btn-secondary" href="./fonts/KiriKakuJP-Regular.ttf" download>
+          TTF のみ（2.4 MB）
+        </a>
+        <a class="btn btn-ghost" href="https://github.com/Gitomochang/kirikaku-jp" target="_blank" rel="noopener">
+          GitHub リポジトリを見る
+        </a>
+      </div>
+    </div>
+    <div class="hero-stripe"><span></span><span></span><span></span></div>
+  </header>
+
+  <main class="container">
+    <!-- Interactive Live Type Tester -->
+    <section class="card">
+      <h2 class="section-title">ブラウザ上で試し打ち（Live Preview）</h2>
+      <div class="controls">
+        <label class="control-group">
+          サイズ <span id="sizeVal">56px</span>
+          <input id="sizeRange" type="range" min="24" max="110" value="56" />
+        </label>
+        <label class="control-group">
+          字間 <span id="trackVal">-0.02em</span>
+          <input id="trackRange" type="range" min="-6" max="12" value="-2" />
+        </label>
+        <div class="swatches" aria-label="背景配色プリセット">
+          <button class="swatch active" data-bg="#ffffff" data-fg="#14171e" style="background:#ffffff" title="白背景"></button>
+          <button class="swatch" data-bg="#14171e" data-fg="#ffffff" style="background:#14171e" title="黒背景"></button>
+          <button class="swatch" data-bg="#d6303c" data-fg="#ffffff" style="background:#d6303c" title="レッド"></button>
+          <button class="swatch" data-bg="#5d2f88" data-fg="#ffffff" style="background:#5d2f88" title="バイオレット"></button>
+          <button class="swatch" data-bg="#87a428" data-fg="#ffffff" style="background:#87a428" title="グリーン"></button>
+        </div>
+      </div>
+
+      <div class="preset-pills">
+        <button class="pill" data-text="勇気をもって、新しい世界へ！&#10;2027 SUMMER ADVENTURE">キャッチコピー</button>
+        <button class="pill" data-text="第26回世界スカウトジャンボリー&#10;仲間と挑む、忘れられない17日間！">イベント見出し</button>
+        <button class="pill" data-text="あいうえおかきくけこ ガギグゲゴ&#10;ポーランドへ出発！「冒険」スタート！">かな・約物チェック</button>
+        <button class="pill" data-text="鬱 響 議 驚 警 鑑 譲 醸 躍 繊 襲 露 覇 魔 鶴 麗&#10;岐阜県可児市・那須野営場・渡邊・髙橋・齋藤">高画数・人名漢字</button>
+      </div>
+
+      <div id="stage" class="tester-stage" style="background:#ffffff; color:#14171e;">
+        <textarea id="testerInput" class="tester-input" spellcheck="false">勇気をもって、新しい世界へ！
+2027 SUMMER ADVENTURE</textarea>
+      </div>
+    </section>
+
+    <!-- Highlights -->
+    <section class="card">
+      <h2 class="section-title">設計のポイント</h2>
+      <div class="grid-3">
+        <div class="mini-box">
+          <h3>漢字 × かな のハイブリッド</h3>
+          <p>
+            漢字は <code>Zen Kaku Gothic New Black</code> の整った骨格と鋭いぶつ切り端、かな・約物は <code>RocknRoll One</code> の躍動感あるエッジを融合し、線幅と重心を統一しました。
+          </p>
+        </div>
+        <div class="mini-box">
+          <h3>射影カット加工と控えめバウンス</h3>
+          <p>
+            直線を直線のまま保つ 2D 射影（台形テーパー）と控えめな傾き・上下バウンスを全 7,791 グリフに適用。丸みをつけず、切り文字のようなキレを残しています。
+          </p>
+        </div>
+        <div class="mini-box">
+          <h3>欧文ディスプレイ書体とも好相性</h3>
+          <p>
+            第26回世界スカウトジャンボリー（26WSJ）の広報制作で <code>Bravely Script</code> に馴染む日本語見出し書体を目指して制作しました（※非公式の独立オープンソースフォントです）。
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- CSS Usage -->
+    <section class="card">
+      <h2 class="section-title">Web / CSS での使い方</h2>
+      <div class="code-wrap">
+        <button class="copy-btn" id="copyBtn">コピー</button>
+        <pre><code id="cssCode">@font-face {
+  font-family: "KiriKaku JP";
+  src: url("./fonts/KiriKakuJP-Regular.woff2") format("woff2"),
+       url("./fonts/KiriKakuJP-Regular.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+.headline {
+  /* 欧文ディスプレイ書体を前に置くと英数字だけ自動で混植できます */
+  font-family: "YourLatinDisplayFont", "KiriKaku JP", sans-serif;
+}</code></pre>
+      </div>
+    </section>
+
+    <!-- Full Specimen -->
+    <section class="card">
+      <h2 class="section-title">収録見本帳（Specimen）</h2>
+      <img class="specimen-img" src="./specimen/kirikaku_jp_specimen.png" alt="KiriKaku JP v1.0.0 見本帳" loading="lazy" />
+    </section>
+  </main>
+
+  <footer>
+    <div class="container">
+      <p>
+        <strong>KiriKaku JP</strong> is licensed under the <a href="./OFL.txt">SIL Open Font License, Version 1.1</a>.
+        Derived from <a href="https://github.com/googlefonts/zen-kakugothic" target="_blank" rel="noopener">Zen Kaku Gothic New</a> (Copyright 2022 The Zen Kaku Gothic Project Authors)
+        and <a href="https://github.com/fontworks-fonts/RocknRoll" target="_blank" rel="noopener">RocknRoll One</a> (Copyright 2020 The RocknRoll Project Authors).
+      </p>
+      <p>
+        本フォントは独立したオープンソースプロジェクトであり、特定の大会・団体の公式フォントではありません。
+      </p>
+    </div>
+  </footer>
+
+  <script>
+    const input = document.getElementById("testerInput");
+    const stage = document.getElementById("stage");
+    const sizeRange = document.getElementById("sizeRange");
+    const sizeVal = document.getElementById("sizeVal");
+    const trackRange = document.getElementById("trackRange");
+    const trackVal = document.getElementById("trackVal");
+
+    sizeRange.addEventListener("input", () => {
+      const v = sizeRange.value + "px";
+      input.style.fontSize = v;
+      sizeVal.textContent = v;
+    });
+
+    trackRange.addEventListener("input", () => {
+      const v = (trackRange.value / 100).toFixed(2) + "em";
+      input.style.letterSpacing = v;
+      trackVal.textContent = v;
+    });
+
+    document.querySelectorAll(".swatch").forEach((btn) => {
+      btn.addEventListener("click", () => {
+        document.querySelectorAll(".swatch").forEach((b) => b.classList.remove("active"));
+        btn.classList.add("active");
+        stage.style.backgroundColor = btn.dataset.bg;
+        stage.style.color = btn.dataset.fg;
+      });
+    });
+
+    document.querySelectorAll(".pill").forEach((pill) => {
+      pill.addEventListener("click", () => {
+        input.value = pill.dataset.text;
+      });
+    });
+
+    document.getElementById("copyBtn").addEventListener("click", async () => {
+      const text = document.getElementById("cssCode").textContent;
+      try {
+        await navigator.clipboard.writeText(text);
+        const btn = document.getElementById("copyBtn");
+        btn.textContent = "コピーしました";
+        setTimeout(() => (btn.textContent = "コピー"), 1500);
+      } catch (e) {}
+    });
+  </script>
+</body>
+</html>
